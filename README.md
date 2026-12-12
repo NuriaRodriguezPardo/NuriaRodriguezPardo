@@ -44,16 +44,16 @@
 | **Audiovisual Systems** | `Acoustic Design` · `Signal Processing` · `Video Systems (SDI / HDMI / IP)` · `Codecs` · `Audio Mixing` |
 | **Telecommunications** | `Networking` · `TCP/IP & UDP` · `MATLAB Simulation` |
 | **3D Modeling & Design** | ![SolidWorks](https://img.shields.io/badge/SolidWorks-9E4747?style=flat-square&logo=solidworks&logoColor=white) ![Fusion 360](https://img.shields.io/badge/Fusion%20360-B86B52?style=flat-square&logo=autodesk&logoColor=white) ![Maya](https://img.shields.io/badge/Maya-6B4423?style=flat-square&logo=autodesk&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-4A3222?style=flat-square&logo=unity&logoColor=white) |
-<!--
+
 ---
 
 ## Master’s Repositories
 
 | Project | Topics | Stack |
 | :--- | :--- | :--- |
-| [**Crunchy SMDE GPSS**](https://github.com/TheCaptainCraken/crunchy_smde_gpss) | Simulation & modeling project (SMDE / GPSS) | ![Simulation](https://img.shields.io/badge/GPSS-Simulation-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/SMDE-Master-C07A6B?style=flat-square) |
+<!--| [**Crunchy SMDE GPSS**](https://github.com/TheCaptainCraken/crunchy_smde_gpss) | Simulation & modeling project (SMDE / GPSS) | ![Simulation](https://img.shields.io/badge/GPSS-Simulation-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/SMDE-Master-C07A6B?style=flat-square) |-->
 | [**Machine ON/OFF Scheduling**](https://github.com/alejandratraveria/ammm-project) | Mathematical modeling & metaheuristics optimization project (AMMM) | ![Optimization](https://img.shields.io/badge/AMMM-Optimization-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/CPLEX%20%2F%20Python-Master-C07A6B?style=flat-square) |
--->
+
 ---
 
 ## Personal Repositories
