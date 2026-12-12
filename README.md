@@ -51,8 +51,9 @@
 
 | Project | Topics | Stack |
 | :--- | :--- | :--- |
-<!--| [**Crunchy SMDE GPSS**](https://github.com/TheCaptainCraken/crunchy_smde_gpss) | Simulation & modeling project (SMDE / GPSS) | ![Simulation](https://img.shields.io/badge/GPSS-Simulation-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/SMDE-Master-C07A6B?style=flat-square) |-->
 | [**Machine ON/OFF Scheduling**](https://github.com/alejandratraveria/ammm-project) | Mathematical modeling & metaheuristics optimization project (AMMM) | ![Optimization](https://img.shields.io/badge/AMMM-Optimization-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/CPLEX%20%2F%20Python-Master-C07A6B?style=flat-square) |
+<!--| [**Crunchy SMDE GPSS**](https://github.com/TheCaptainCraken/crunchy_smde_gpss) | Simulation & modeling project (SMDE / GPSS) | ![Simulation](https://img.shields.io/badge/GPSS-Simulation-8C5A3C?style=flat-square) ![Modeling](https://img.shields.io/badge/SMDE-Master-C07A6B?style=flat-square) |-->
+
 
 ---
 
