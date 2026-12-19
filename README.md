@@ -63,6 +63,7 @@
 | :--- | :--- | :--- |
 | [**Dragón de Escritorio**](https://github.com/NuriaRodriguezPardo/Drag-n-de-escritorio) | Interactive desktop pet / companion widget | ![Desktop App](https://img.shields.io/badge/Desktop-Pet-D89A9E?style=flat-square&logoColor=3E2723) ![Python](https://img.shields.io/badge/Python-9E6240?style=flat-square&logo=python&logoColor=white) |
 | [**Widget Calendario**](https://github.com/NuriaRodriguezPardo/Widget-Calendario) | Desktop calendar widget built with Rainmeter | [![Python](https://img.shields.io/badge/Python-3.10%2B-9E6240?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Lua](https://img.shields.io/badge/Lua-Rainmeter-7A4B3A?style=flat-square&logo=lua&logoColor=white)](https://lua.org) |
+| [**Personal Web** ](https://github.com/NuriaRodriguezPardo/nunu-webpage) | Personal Web with personal interests and connections | ![JavaScript](https://img.shields.io/badge/JavaScript-C07A6B?style=flat-square&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-B86B52?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-A46858?style=flat-square&logo=css3&logoColor=white) |
 
 ---
 
